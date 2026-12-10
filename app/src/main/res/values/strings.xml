@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CryptoApp</string>
+
+    <string name="tab_coins">Монеты</string>
+    <string name="tab_favorites">Избранное</string>
+    <string name="tab_profile">Профиль</string>
+
+    <string name="coins_title">Криптовалюты</string>
+    <string name="coin_details_title">Детали</string>
+    <string name="back">Назад</string>
+    <string name="retry">Повторить</string>
+    <string name="error_generic">Не удалось загрузить данные</string>
+    <string name="error_network">Нет подключения к интернету.\nПроверьте сеть и повторите попытку.</string>
+    <string name="error_rate_limit">Слишком много запросов к CoinGecko.\nПодождите минуту и повторите.</string>
+    <string name="error_not_found">Монета не найдена</string>
+    <string name="error_server">Сервер CoinGecko временно недоступен.\nПопробуйте позже.</string>
+
+    <string name="market_cap">Капитализация</string>
+    <string name="volume_24h">Объём 24ч</string>
+    <string name="circulating_supply">В обращении</string>
+    <string name="max_supply">Макс. эмиссия</string>
+    <string name="high_24h">Максимум 24ч</string>
+    <string name="low_24h">Минимум 24ч</string>
+
+    <string name="section_market">Рынок</string>
+    <string name="section_about">О монете</string>
+    <string name="section_info">Информация</string>
+    <string name="section_sentiment">Настроение сообщества</string>
+    <string name="section_links">Ссылки</string>
+    <string name="show_more">Показать полностью</string>
+    <string name="show_less">Свернуть</string>
+    <string name="hashing_algorithm">Алгоритм</string>
+    <string name="genesis_date">Дата запуска</string>
+    <string name="watchlist_users">В вотчлистах</string>
+    <string name="link_homepage">Сайт</string>
+    <string name="link_explorer">Обозреватель блоков</string>
+    <string name="link_reddit">Reddit</string>
+    <string name="link_github">GitHub</string>
+
+    <string name="coins_empty">По выбранным фильтрам монет не найдено</string>
+
+    <string name="favorites_empty">Пока пусто.\nОткройте монету и нажмите ♡, чтобы добавить её в избранное.</string>
+    <string name="favorites_hint">Сохранено на устройстве и доступно без интернета. Цены — на момент добавления.</string>
+    <string name="favorite_add">Добавить в избранное</string>
+    <string name="favorite_remove">Убрать из избранного</string>
+
+    <string name="filters_title">Фильтры</string>
+    <string name="filters_reset">Сбросить</string>
+    <string name="filters_apply">Готово</string>
+    <string name="filter_currency">Валюта</string>
+    <string name="filter_order">Сортировка</string>
+    <string name="filter_category">Категория</string>
+    <string name="currency_usd">USD $</string>
+    <string name="currency_eur">EUR €</string>
+    <string name="currency_rub">RUB ₽</string>
+    <string name="order_market_cap_desc">Капитализация: по убыванию</string>
+    <string name="order_market_cap_asc">Капитализация: по возрастанию</string>
+    <string name="order_volume_desc">Объём торгов: по убыванию</string>
+    <string name="order_volume_asc">Объём торгов: по возрастанию</string>
+    <string name="category_all">Все</string>
+    <string name="category_layer_1">Layer 1</string>
+    <string name="category_smart_contract">Смарт-контракты</string>
+    <string name="category_defi">DeFi</string>
+    <string name="category_meme">Мем-коины</string>
+    <string name="category_stablecoins">Стейблкоины</string>
+    <string name="category_ai">ИИ</string>
+    <string name="category_gaming">Игры</string>
+</resources>
