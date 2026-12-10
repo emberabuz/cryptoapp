@@ -1,6 +1,6 @@
 # CryptoApp 
 
-Предметная область: **CoinGecko** (вариант 15). Данные загружаются из [CoinGecko API v3](https://docs.coingecko.com/reference/introduction),
+Предметная область: **CoinGecko**. Данные загружаются из [CoinGecko API v3](https://docs.coingecko.com/reference/introduction),
 фильтры и профиль хранятся в **DataStore**, избранное — в **Room**.
 
 ### Модули
